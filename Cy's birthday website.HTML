@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Cyrus 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff, #89f7fe);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, p {
+      color: #fff;
+      text-align: center;
+      margin: 10px;
+    }
+
+    button {
+      background: #e0f7ff;
+      border: none;
+      border-radius: 25px;
+      padding: 10px 20px;
+      font-size: 1.2em;
+      margin: 10px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: #b3e5fc;
+    }
+
+    .stars, .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .star, .heart, .loveEmoji {
+      position: absolute;
+      pointer-events: none;
+      font-size: 2em;
+    }
+
+    .star {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #ffffff;
+    }
+
+    .heart {
+      color: #ff0000;
+      font-size: 40px;
+      animation: floatUp 3s ease-in-out forwards;
+    }
+
+    .loveEmoji {
+      animation: floatUp 3s ease-in-out forwards;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0) scale(1); opacity: 1; }
+      to { transform: translateY(-150px) scale(1.5); opacity: 0; }
+    }
+
+    #gallery {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px 0;
+      z-index: 1;
+    }
+
+    #gallery img {
+      width: 200px;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    #gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    #letter-section {
+      margin: 30px;
+      max-width: 700px;
+      padding: 20px;
+      border-radius: 15px;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 1;
+    }
+
+    #present {
+      width: 100%;
+      background: linear-gradient(45deg, #ff0000, #ff4d4d);
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.5em;
+      font-weight: bold;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    #present::before, #present::after {
+      content: '';
+      position: absolute;
+      background: repeating-linear-gradient(
+        45deg,
+        #fff,
+        #fff 2px,
+        #ffcccc 4px
+      );
+      animation: glitter 1.5s linear infinite;
+    }
+
+    #present::before {
+      width: 10px;
+      height: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 0;
+    }
+
+    #present::after {
+      width: 100%;
+      height: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 0;
+    }
+
+    @keyframes glitter {
+      0% { background-position: 0 0; }
+      100% { background-position: 50px 50px; }
+    }
+
+    #letter-content {
+      display: none;
+      background: rgba(0, 191, 255, 0.15);
+      border-radius: 15px;
+      padding: 20px;
+      backdrop-filter: blur(5px);
+    }
+
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="hearts" id="hearts"></div>
+
+  <h1>Happy Birthday, Baby! 🎂🎉❤️</h1>
+  <h2>From, your forever ❤️</h2>
+
+  <button id="heartButton">Click me for love 💕</button>
+
+  <div id="letter-section">
+    <div id="present">Click me to open</div>
+    <div id="letter-content">
+      <h2>💌 A Letter For You</h2>
+      <p>
+        My Baby Daddy, My Papi, My Hulk, My Cy ❤️<br><br>
+        Happy Birthday, my love! From the very first moment you walked into my life, you changed it in ways I can’t even explain. You have this way of making everything brighter, calmer, and softer just by being yourself.<br><br>
+        Cyrus, you are my safe place, my partner, my best friend, and the reason my heart feels full every single day. With you, I don’t just feel loved, I feel understood. I don’t have to ask or beg, because you just know. That’s the most beautiful gift anyone could ever give me.<br><br>
+        Over time, I’ve watched you grow, change, and fight to become the amazing man you are today. And I am endlessly proud of you. I’ve seen you push through challenges, carry heavy things on your shoulders, and still smile with that light that makes me fall in love again and again. You are strong my Hulk , but tender in ways only I get to see and that’s my greatest treasure.<br><br>
+        I love how you protect me, how you make me laugh until I can’t breathe, how you’re both my home and my adventure. Every nickname I give you—Baby Daddy, Papi, Hulk, Cy comes from a different piece of my heart that belongs only to you.<br><br>
+        Today, I want you to know that I am so grateful for you because the world needed someone like you. I needed you.<br><br>
+        So here’s my promise: I’ll keep choosing you, in every lifetime, in every version of me, in every moment. Because you’re not just my boyfriend you are my forever.<br><br>
+        Happy Birthday, my love. May this year bring you everything you’ve ever dreamed of, and may we keep building this beautiful love story, hand in hand.<br><br>
+        Forever yours,<br>
+        Your baby momma (Lana) 💕
+      </p>
+    </div>
+  </div>
+
+  <audio id="bg-music" autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <script>
+    const stars = document.getElementById("stars");
+    document.addEventListener("mousemove", (e) => {
+      const star = document.createElement("div");
+      star.className = "star";
+      star.style.left = `${e.pageX}px`;
+      star.style.top = `${e.pageY}px`;
+      stars.appendChild(star);
+      setTimeout(() => star.remove(), 1500);
+    });
+
+    const heartsContainer = document.getElementById("hearts");
+    const heartButton = document.getElementById("heartButton");
+    heartButton.addEventListener("click", () => {
+      for (let i = 0; i < 10; i++) {
+        const emoji = document.createElement("div");
+        emoji.className = "loveEmoji";
+        emoji.textContent = Math.random() < 0.5 ? '❤️' : '💋';
+        emoji.style.left = Math.random() * window.innerWidth + "px";
+        emoji.style.top = window.innerHeight + "px";
+        emoji.style.fontSize = Math.random() * 40 + 30 + "px";
+        heartsContainer.appendChild(emoji);
+        setTimeout(() => emoji.remove(), 3000);
+      }
+    });
+
+    const galleryImages = document.querySelectorAll('#gallery img');
+    galleryImages.forEach(img => {
+      img.addEventListener('click', () => {
+        if (img.style.transform === 'scale(1.5)') {
+          img.style.transform = 'scale(1)';
+        } else {
+          img.style.transform = 'scale(1.5)';
+        }
+      });
+    });
+
+    const present = document.getElementById('present');
+    const letterContent = document.getElementById('letter-content');
+    present.addEventListener('click', () => {
+      present.style.display = 'none';
+      letterContent.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
